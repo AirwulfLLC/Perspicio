@@ -1,5 +1,5 @@
 # Perspicio
-Last updated November 15, 2026
+Last updated December 3, 2026
 
 Perspicio ("the app") is a study application operated by Airwulf LLC. This policy describes what we collect, why, and the choices you have.
 
@@ -64,6 +64,7 @@ We do not use advertising identifiers to track you across other companies' apps 
 
 Data retention and deletion
 Your data is retained while your account is active. You can permanently delete your account at any time from Office → Delete Account in the app. Deletion removes your content from our systems, including cached AI results and your learner profile; copies may also remain in backups until those backups expire. Copies held in Google Firebase's sign-in and database services (Authentication and Firestore) are removed by an automatic process that retries until it succeeds, normally within an hour. We keep a deletion record for 30 days after the deletion finishes. It holds only an internal account number, dates, the outcome of each deletion step, and the last error message, if there was one. Subscriptions billed through Apple cannot be cancelled by us — cancel them in your Apple ID subscription settings, otherwise Apple will continue to bill you after the account is deleted.
+When you delete a deck, card, note, goal or library item, our servers remove it from your synced data once they receive the deletion from your device, normally on its next sync, and your other devices remove it when they next sync. Its copy in our Firebase database (Firestore) is removed by a separate automatic process that retries until it succeeds. We keep a copy of the deleted item so we can restore it if you ask while that copy exists; a scheduled cleanup erases these copies once they are 30 days old, and they can be erased sooner when the copies kept for your account reach their size limit. Copies may also remain in backups until those backups expire. Once the copy is erased, only a record that the item was deleted remains (its type, an internal ID, the dates and internal processing flags, no content), so your other devices do not bring it back; it is removed when you delete your account. Deleting a deck does not unpublish a copy you published to the marketplace (Study Hall): unpublish it from the deck's page or from Study Hall.
 Deleting your account does not remove everything:
 Decks you published to the marketplace stay available to other users, without your account attached, unless you unpublish them first.
 AI usage records (the feature, time, token counts, and estimated cost of each request) and in-app usage events stay with your account ID removed. Usage events can still carry the random install ID. We keep both without a fixed deletion date.
